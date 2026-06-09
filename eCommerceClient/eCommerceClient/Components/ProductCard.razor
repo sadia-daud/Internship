@@ -1,0 +1,30 @@
+﻿@using eCommerceClient.Model
+
+<div class="product-card">
+
+    <img src="@Product.ImageUrl"
+         width="150" />
+
+    <div>
+
+        <h4>@Product.Name</h4>
+
+        <h3>$@Product.Price</h3>
+
+        <p>
+            @Product.Description
+        </p>
+
+        <button>
+            View Details
+        </button>
+
+    </div>
+
+</div>
+
+@code {
+
+    [Parameter]
+    public Product Product { get; set; }
+}

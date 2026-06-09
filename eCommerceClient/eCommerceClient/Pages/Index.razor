@@ -1,0 +1,38 @@
+﻿@page "/"
+@using EcommerceClient.Services
+@using eCommerceClient.Model
+@inject ProductService ProductService
+@inject CartService CartService
+
+<h3>Products</h3>
+
+<div class="row">
+    @foreach (var product in products)
+    {
+        <div class="col-md-4">
+            <div class="card m-2 p-2">
+                <img src="https://via.placeholder.com/150" class="card-img-top" />
+                <div class="card-body">
+                    <h5>@product.Name</h5>
+                    <p>@product.Price Rs</p>
+
+                    <button class="btn btn-primary"
+                            @onclick="() => AddToCart(product)">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+@code {
+    List<Product> products = new();
+
+    protected override void OnInitialized() => products = ProductService.GetProducts();
+
+    void AddToCart(Product p)
+    {
+        CartService.Add(p);
+    }
+}

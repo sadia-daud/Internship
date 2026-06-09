@@ -1,0 +1,32 @@
+﻿@page "/products"
+@using EcommerceClient.Services
+@using eCommerceClient.Components
+@using eCommerceClient.Model
+
+@inject ProductService ProductService
+
+<Header />
+
+<div class="main-container">
+
+    <SidebarFilter />
+
+    <div class="products">
+
+        @foreach (var product in products)
+        {
+            <Component />
+        }
+
+    </div>
+
+</div>
+
+<Footer />
+
+@code {
+
+    List<eCommerceClient.Models.Product> products = new();
+
+    protected override void OnInitialized() => products = ProductService.GetProducts();
+}

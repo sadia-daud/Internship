@@ -1,0 +1,410 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\shared\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\shared\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\shared\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\shared\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\pages\\product.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\pages\\product.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\pages\\productdetails.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\pages\\productdetails.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\ecommerceclient.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\ecommerceclient.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\pages\\component.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\pages\\component.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\components\\productcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\components\\productcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\components\\header.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\components\\header.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\components\\footer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\components\\footer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\_Imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:_Imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\wwwroot\\css\\site.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\wwwroot\\css\\site.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\components\\sidebarfilter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\components\\sidebarfilter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\ecommerceclient.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\ecommerceclient.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\model\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\model\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\model\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\model\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|c:\\users\\rizwan computers\\source\\repos\\ecommerceclient\\ecommerceclient\\components\\pagination.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B43A69-CCCF-4DA8-85AD-0991066285C6}|eCommerceClient\\eCommerceClient.csproj|solutionrelative:ecommerceclient\\components\\pagination.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "eCommerceClient.http",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\eCommerceClient.http",
+              "RelativeDocumentMoniker": "eCommerceClient\\eCommerceClient.http",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\eCommerceClient.http",
+              "RelativeToolTip": "eCommerceClient\\eCommerceClient.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-06-09T16:26:41.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "eCommerceClient\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\WeatherForecast.cs",
+              "RelativeToolTip": "eCommerceClient\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T16:11:13.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\_Imports.razor",
+              "RelativeDocumentMoniker": "_Imports.razor",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\_Imports.razor",
+              "RelativeToolTip": "_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-09T16:02:30.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\_Imports.razor",
+              "RelativeDocumentMoniker": "eCommerceClient\\_Imports.razor",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\_Imports.razor",
+              "RelativeToolTip": "eCommerceClient\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-09T15:59:42.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Pages\\Index.razor",
+              "RelativeDocumentMoniker": "eCommerceClient\\Pages\\Index.razor",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Pages\\Index.razor",
+              "RelativeToolTip": "eCommerceClient\\Pages\\Index.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-09T15:54:43.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Services\\CartService.cs",
+              "RelativeDocumentMoniker": "eCommerceClient\\Services\\CartService.cs",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Services\\CartService.cs",
+              "RelativeToolTip": "eCommerceClient\\Services\\CartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T15:50:23.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Shared\\NavMenu.razor",
+              "RelativeDocumentMoniker": "eCommerceClient\\Shared\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Shared\\NavMenu.razor",
+              "RelativeToolTip": "eCommerceClient\\Shared\\NavMenu.razor",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-09T15:49:39.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Shared\\MainLayout.razor",
+              "RelativeDocumentMoniker": "eCommerceClient\\Shared\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Shared\\MainLayout.razor",
+              "RelativeToolTip": "eCommerceClient\\Shared\\MainLayout.razor",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-09T15:49:11.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Component.razor",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Pages\\Component.razor",
+              "RelativeDocumentMoniker": "eCommerceClient\\Pages\\Component.razor",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Pages\\Component.razor",
+              "RelativeToolTip": "eCommerceClient\\Pages\\Component.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-09T15:39:29.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Program.cs",
+              "RelativeDocumentMoniker": "eCommerceClient\\Program.cs",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Program.cs",
+              "RelativeToolTip": "eCommerceClient\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T15:32:00.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "site.cs",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\wwwroot\\css\\site.cs",
+              "RelativeDocumentMoniker": "eCommerceClient\\wwwroot\\css\\site.cs",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\wwwroot\\css\\site.cs",
+              "RelativeToolTip": "eCommerceClient\\wwwroot\\css\\site.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T15:29:29.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "eCommerceClient",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\eCommerceClient.csproj",
+              "RelativeDocumentMoniker": "eCommerceClient\\eCommerceClient.csproj",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\eCommerceClient.csproj",
+              "RelativeToolTip": "eCommerceClient\\eCommerceClient.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-09T15:24:53.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "eCommerceClient\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Services\\ProductService.cs",
+              "RelativeToolTip": "eCommerceClient\\Services\\ProductService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T15:24:37.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Brand.cs",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Model\\Brand.cs",
+              "RelativeDocumentMoniker": "eCommerceClient\\Model\\Brand.cs",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Model\\Brand.cs",
+              "RelativeToolTip": "eCommerceClient\\Model\\Brand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T15:24:08.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Model\\Category.cs",
+              "RelativeDocumentMoniker": "eCommerceClient\\Model\\Category.cs",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Model\\Category.cs",
+              "RelativeToolTip": "eCommerceClient\\Model\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T15:23:53.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Model\\Product.cs",
+              "RelativeDocumentMoniker": "eCommerceClient\\Model\\Product.cs",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Model\\Product.cs",
+              "RelativeToolTip": "eCommerceClient\\Model\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T15:23:34.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Footer.razor",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Components\\Footer.razor",
+              "RelativeDocumentMoniker": "eCommerceClient\\Components\\Footer.razor",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Components\\Footer.razor",
+              "RelativeToolTip": "eCommerceClient\\Components\\Footer.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-09T15:23:13.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Pagination.razor",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Components\\Pagination.razor",
+              "RelativeDocumentMoniker": "eCommerceClient\\Components\\Pagination.razor",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Components\\Pagination.razor",
+              "RelativeToolTip": "eCommerceClient\\Components\\Pagination.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-09T15:22:55.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductCard.razor",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Components\\ProductCard.razor",
+              "RelativeDocumentMoniker": "eCommerceClient\\Components\\ProductCard.razor",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Components\\ProductCard.razor",
+              "RelativeToolTip": "eCommerceClient\\Components\\ProductCard.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-09T15:22:38.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SidebarFilter.razor",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Components\\SidebarFilter.razor",
+              "RelativeDocumentMoniker": "eCommerceClient\\Components\\SidebarFilter.razor",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Components\\SidebarFilter.razor",
+              "RelativeToolTip": "eCommerceClient\\Components\\SidebarFilter.razor",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAABYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-09T15:22:12.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Header.razor",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Components\\Header.razor",
+              "RelativeDocumentMoniker": "eCommerceClient\\Components\\Header.razor",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Components\\Header.razor",
+              "RelativeToolTip": "eCommerceClient\\Components\\Header.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-09T15:21:51.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductDetails.razor",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Pages\\ProductDetails.razor",
+              "RelativeDocumentMoniker": "eCommerceClient\\Pages\\ProductDetails.razor",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Pages\\ProductDetails.razor",
+              "RelativeToolTip": "eCommerceClient\\Pages\\ProductDetails.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-09T15:21:07.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.razor",
+              "DocumentMoniker": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Pages\\Product.razor",
+              "RelativeDocumentMoniker": "eCommerceClient\\Pages\\Product.razor",
+              "ToolTip": "C:\\Users\\Rizwan computers\\source\\repos\\eCommerceClient\\eCommerceClient\\Pages\\Product.razor",
+              "RelativeToolTip": "eCommerceClient\\Pages\\Product.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-09T15:20:44.525Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
